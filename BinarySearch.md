@@ -1,6 +1,5 @@
 ## Binary Search explanation.
-### Proportional to log(N)
-
+### Efficiency O(N2)
 The find() method searches for a specified item by repeatedly dividing in half the range of array elements to be considered. The method looks like this:
 
 	public int find(long searchKey) {
