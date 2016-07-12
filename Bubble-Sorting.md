@@ -1,5 +1,5 @@
 ## Bubble Sorting explanation.
-### 
+### Efficiency  O(N2)
 
 	public void bubbleSort() {		//bubble sorting realization
 		int out, in;
