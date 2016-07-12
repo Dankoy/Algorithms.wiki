@@ -1,4 +1,5 @@
-### Binary Search method explanation.
+## Binary Search explanation.
+### Proportional to log(N)
 
 The find() method searches for a specified item by repeatedly dividing in half the range of array elements to be considered. The method looks like this:
 
