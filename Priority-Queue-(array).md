@@ -1,4 +1,4 @@
-## Priority Queue 
+## Priority Queue based on array
 
 ### Efficiency 
 
